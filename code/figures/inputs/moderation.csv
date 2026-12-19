@@ -1,0 +1,97 @@
+scope,outcome,term,coef,q_value
+Global,log_sufficiency_ratio,int_female_GII,-0.03747045792,0.6687189463
+Global,log_sufficiency_ratio,int_SES_income_ineq,-0.03237761537,0.6327924522
+Global,log_sufficiency_ratio,int_education_edu_ineq,0.4389635903,0.02411043739
+Global,log_sufficiency_ratio,int_rural_urbanisation,0.3843231253,0.002534059003
+Global,sufficiency_gap,int_female_GII,-0.058,0.67
+Global,sufficiency_gap,int_SES_income_ineq,-0.061,0.618
+Global,sufficiency_gap,int_education_edu_ineq,-0.285,0.581
+Global,sufficiency_gap,int_rural_urbanisation,0.026,0.789
+Global,sufficiency_deficit,int_female_GII,-0.103,0.301
+Global,sufficiency_deficit,int_SES_income_ineq,-0.048,0.333
+Global,sufficiency_deficit,int_education_edu_ineq,-0.291,0.301
+Global,sufficiency_deficit,int_rural_urbanisation,0.061,0.523
+South Asia,log_sufficiency_ratio,int_female_GII,-3.469128622,0.0003261008047
+South Asia,log_sufficiency_ratio,int_SES_income_ineq,0.026195485,0.9504739528
+South Asia,log_sufficiency_ratio,int_education_edu_ineq,1.430415904,0.3824202987
+South Asia,log_sufficiency_ratio,int_rural_urbanisation,-0.1696868856,0.9119718836
+Sub-Saharan Africa,log_sufficiency_ratio,int_female_GII,-0.2903461986,0.9119718836
+Sub-Saharan Africa,log_sufficiency_ratio,int_SES_income_ineq,-0.176834924,0.4286390068
+Sub-Saharan Africa,log_sufficiency_ratio,int_education_edu_ineq,-0.7319223614,0.7007265254
+Sub-Saharan Africa,log_sufficiency_ratio,int_rural_urbanisation,0.3015504706,0.4855140408
+Europe,log_sufficiency_ratio,int_female_GII,-0.1351625056,0.7557106764
+Europe,log_sufficiency_ratio,int_SES_income_ineq,0.04341572697,0.9504739528
+Europe,log_sufficiency_ratio,int_education_edu_ineq,0.01380104145,0.95072806
+Europe,log_sufficiency_ratio,int_rural_urbanisation,0.2643002289,4.512388729e-05
+Latin America and the Caribbean,log_sufficiency_ratio,int_female_GII,1.171598294,0.004454438494
+Latin America and the Caribbean,log_sufficiency_ratio,int_SES_income_ineq,0.2909535283,0.3666496394
+Latin America and the Caribbean,log_sufficiency_ratio,int_education_edu_ineq,0.4173058045,0.08319517534
+Latin America and the Caribbean,log_sufficiency_ratio,int_rural_urbanisation,0.2774276329,0.1848956094
+Northern Africa and Western Asia,log_sufficiency_ratio,int_female_GII,0.7001971532,0.007771788428
+Northern Africa and Western Asia,log_sufficiency_ratio,int_SES_income_ineq,0.0712915042,0.8079051064
+Northern Africa and Western Asia,log_sufficiency_ratio,int_education_edu_ineq,-0.01741650795,0.9504739528
+Northern Africa and Western Asia,log_sufficiency_ratio,int_rural_urbanisation,-0.01424044223,0.9504739528
+Northern America and Oceania,log_sufficiency_ratio,int_female_GII,0.03389454371,0.9504739528
+Northern America and Oceania,log_sufficiency_ratio,int_SES_income_ineq,-0.2440307493,0.01262641439
+Northern America and Oceania,log_sufficiency_ratio,int_education_edu_ineq,-7.872792535,0.9504739528
+Northern America and Oceania,log_sufficiency_ratio,int_rural_urbanisation,1.171297749,0.01715449822
+Eastern and South-eastern Asia,log_sufficiency_ratio,int_female_GII,0.05977660574,0.9504739528
+Eastern and South-eastern Asia,log_sufficiency_ratio,int_SES_income_ineq,-0.06546759022,0.9119718836
+Eastern and South-eastern Asia,log_sufficiency_ratio,int_education_edu_ineq,0.295604886,0.9119718836
+Eastern and South-eastern Asia,log_sufficiency_ratio,int_rural_urbanisation,0.5108327326,0.1848956094
+South Asia,sufficiency_gap,int_female_GII,2.487731641,0.003793784479
+South Asia,sufficiency_gap,int_SES_income_ineq,0.7366037089,0.04149173056
+South Asia,sufficiency_gap,int_education_edu_ineq,1.676976065,0.09791370138
+South Asia,sufficiency_gap,int_rural_urbanisation,0.2658888907,0.1264909981
+Sub-Saharan Africa,sufficiency_gap,int_female_GII,-0.63653245,0.1706607008
+Sub-Saharan Africa,sufficiency_gap,int_SES_income_ineq,0.2073660203,0.1013223007
+Sub-Saharan Africa,sufficiency_gap,int_education_edu_ineq,1.348305838,0.0005611474583
+Sub-Saharan Africa,sufficiency_gap,int_rural_urbanisation,0.5351925633,0.01118052348
+Europe,sufficiency_gap,int_female_GII,0.1220962911,0.6094111443
+Europe,sufficiency_gap,int_SES_income_ineq,0.2063535737,0.5193307828
+Europe,sufficiency_gap,int_education_edu_ineq,0.4843119001,0.3258838999
+Europe,sufficiency_gap,int_rural_urbanisation,0.0292487394,0.8704109312
+Latin America and the Caribbean,sufficiency_gap,int_female_GII,-1.457699662,0.04149173056
+Latin America and the Caribbean,sufficiency_gap,int_SES_income_ineq,-0.449306745,0.1521967271
+Latin America and the Caribbean,sufficiency_gap,int_education_edu_ineq,-0.5984921909,0.2127905653
+Latin America and the Caribbean,sufficiency_gap,int_rural_urbanisation,0.1594215637,0.3925101545
+Northern Africa and Western Asia,sufficiency_gap,int_female_GII,-0.6160629017,0.020754475
+Northern Africa and Western Asia,sufficiency_gap,int_SES_income_ineq,0.05416137529,0.8704109312
+Northern Africa and Western Asia,sufficiency_gap,int_education_edu_ineq,0.07447431499,0.6094111443
+Northern Africa and Western Asia,sufficiency_gap,int_rural_urbanisation,-0.2550504746,0.1190454281
+Northern America and Oceania,sufficiency_gap,int_female_GII,0.9125415299,0.3565306603
+Northern America and Oceania,sufficiency_gap,int_SES_income_ineq,0.7150632585,0.6094111443
+Northern America and Oceania,sufficiency_gap,int_education_edu_ineq,-626.4755212,0.01789133857
+Northern America and Oceania,sufficiency_gap,int_rural_urbanisation,6.249949965,0.01205101487
+Eastern and South-eastern Asia,sufficiency_gap,int_female_GII,-0.5195453562,0.005593716631
+Eastern and South-eastern Asia,sufficiency_gap,int_SES_income_ineq,0.2413305563,0.05742277693
+Eastern and South-eastern Asia,sufficiency_gap,int_education_edu_ineq,-2.05035867,0.009476414589
+Eastern and South-eastern Asia,sufficiency_gap,int_rural_urbanisation,1.013684975,0.01175997082
+South Asia,sufficiency_deficit,int_female_GII,2.717955847,0.0001941333628
+South Asia,sufficiency_deficit,int_SES_income_ineq,0.3871035096,0.2001855047
+South Asia,sufficiency_deficit,int_education_edu_ineq,1.205034158,0.1169925614
+South Asia,sufficiency_deficit,int_rural_urbanisation,0.140427327,0.7877975592
+Sub-Saharan Africa,sufficiency_deficit,int_female_GII,-0.8153269894,0.0009962392901
+Sub-Saharan Africa,sufficiency_deficit,int_SES_income_ineq,0.1194887835,0.160784595
+Sub-Saharan Africa,sufficiency_deficit,int_education_edu_ineq,1.114194382,0.0001941333628
+Sub-Saharan Africa,sufficiency_deficit,int_rural_urbanisation,0.2768059528,0.1577192874
+Europe,sufficiency_deficit,int_female_GII,0.2259846259,0.3482870999
+Europe,sufficiency_deficit,int_SES_income_ineq,0.3221933362,0.2051702661
+Europe,sufficiency_deficit,int_education_edu_ineq,0.5268859458,0.2101904163
+Europe,sufficiency_deficit,int_rural_urbanisation,0.05859804097,0.7978975721
+Latin America and the Caribbean,sufficiency_deficit,int_female_GII,-1.544752537,0.002024783367
+Latin America and the Caribbean,sufficiency_deficit,int_SES_income_ineq,-0.4714529985,0.1107429557
+Latin America and the Caribbean,sufficiency_deficit,int_education_edu_ineq,-0.6110959907,0.2001855047
+Latin America and the Caribbean,sufficiency_deficit,int_rural_urbanisation,0.2534926325,0.2101904163
+Northern Africa and Western Asia,sufficiency_deficit,int_female_GII,-0.682014885,0.006888804718
+Northern Africa and Western Asia,sufficiency_deficit,int_SES_income_ineq,-0.004672399799,0.9858464817
+Northern Africa and Western Asia,sufficiency_deficit,int_education_edu_ineq,0.08321195218,0.528195629
+Northern Africa and Western Asia,sufficiency_deficit,int_rural_urbanisation,-0.1344635637,0.2101904163
+Northern America and Oceania,sufficiency_deficit,int_female_GII,-0.8043537301,0.6808203138
+Northern America and Oceania,sufficiency_deficit,int_SES_income_ineq,1.984388243,0.007442970673
+Northern America and Oceania,sufficiency_deficit,int_education_edu_ineq,-533.2337099,0.2351404396
+Northern America and Oceania,sufficiency_deficit,int_rural_urbanisation,4.530976535,0.001590830113
+Eastern and South-eastern Asia,sufficiency_deficit,int_female_GII,-0.4548670549,0.001981937861
+Eastern and South-eastern Asia,sufficiency_deficit,int_SES_income_ineq,0.302275686,0.0007491729508
+Eastern and South-eastern Asia,sufficiency_deficit,int_education_edu_ineq,-2.219085966,0.0001941333628
+Eastern and South-eastern Asia,sufficiency_deficit,int_rural_urbanisation,0.8023363276,0.01747317549

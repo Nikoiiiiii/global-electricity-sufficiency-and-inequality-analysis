@@ -1,0 +1,109 @@
+outcome,region,variable,p_value,effect,lo,hi
+log_sufficiency_ratio,Global,SES_raw,0.004615647605,13.26055336,3.910946306,23.45141106
+log_sufficiency_ratio,Global,rural,6.36697686e-05,26.10809986,12.55499428,41.29317807
+log_sufficiency_ratio,Global,education,0.9832581222,-0.3227040886,-26.29716282,34.80571035
+log_sufficiency_ratio,Global,female_share,0.09063401086,9.525508439,-1.430258553,21.69898006
+log_sufficiency_ratio,Global,log_GDP_pc,0.472613126,2.381472132,-3.987314036,9.172717446
+log_sufficiency_ratio,Global,log_population,9.550432188e-05,-31.03513974,-42.77765648,-16.88295764
+log_sufficiency_ratio,Global,total_HDD,0.001750440601,28.88499879,9.947743735,51.08398179
+log_sufficiency_ratio,Global,total_CDD,0.0002993410113,42.03374458,17.43254395,71.78870456
+log_sufficiency_ratio,Eastern and South-eastern Asia,SES_raw,9.021350191e-07,24.5703952,14.11475677,35.98401994
+log_sufficiency_ratio,Eastern and South-eastern Asia,rural,0.06465100163,39.13910062,-1.987556282,97.52276941
+log_sufficiency_ratio,Eastern and South-eastern Asia,education,0.3722245303,-15.8426973,-42.38224706,22.92134346
+log_sufficiency_ratio,Eastern and South-eastern Asia,female_share,0.004570607594,22.77339891,6.541936829,41.47769347
+log_sufficiency_ratio,Europe,SES_raw,0.006726818282,17.68812426,4.611105704,32.39984893
+log_sufficiency_ratio,Europe,rural,1.007315321e-09,21.81078847,14.33826931,29.77167031
+log_sufficiency_ratio,Europe,education,0.8631619276,1.735106503,-16.34099458,23.71688909
+log_sufficiency_ratio,Europe,female_share,0.01395195936,-2.681483151,-4.767610377,-0.5496579557
+log_sufficiency_ratio,Latin America and the Caribbean,SES_raw,1.482514659e-06,42.84348312,23.53934336,65.16406931
+log_sufficiency_ratio,Latin America and the Caribbean,rural,0.1610108051,17.06156551,-6.081568767,45.90757044
+log_sufficiency_ratio,Latin America and the Caribbean,education,0.5666017628,-15.38841697,-52.22191128,49.84107099
+log_sufficiency_ratio,Latin America and the Caribbean,female_share,0.769575213,4.322021201,-21.39966598,38.46104145
+log_sufficiency_ratio,Northern Africa and Western Asia,SES_raw,0.03661126954,19.59765621,1.120288265,41.45133105
+log_sufficiency_ratio,Northern Africa and Western Asia,rural,0.1174476469,22.42624102,-4.96941541,57.71958634
+log_sufficiency_ratio,Northern Africa and Western Asia,education,0.05515280986,-52.48239673,-77.78827959,1.654557955
+log_sufficiency_ratio,Northern Africa and Western Asia,female_share,0.06518153127,-7.751865602,-15.3334842,0.508662956
+log_sufficiency_ratio,Northern America and Oceania,SES_raw,0.5649998013,6.565319425,-14.18682539,32.33594206
+log_sufficiency_ratio,Northern America and Oceania,rural,5.011005135e-05,33.36655304,16.04002276,53.28019633
+log_sufficiency_ratio,Northern America and Oceania,education,5.294291938e-06,-61.09970196,-74.09234121,-41.59128003
+log_sufficiency_ratio,Northern America and Oceania,female_share,3.117579239e-08,52.1149066,31.11748257,76.47490141
+log_sufficiency_ratio,South Asia,SES_raw,0.2964280024,14.91266801,-11.47843812,49.17180614
+log_sufficiency_ratio,South Asia,rural,7.455401422e-06,59.15821023,29.87796682,95.03951673
+log_sufficiency_ratio,South Asia,education,0.6684160621,16.01727153,-41.21408708,128.9665436
+log_sufficiency_ratio,South Asia,female_share,0.001651551504,13.55613835,4.91107842,22.9135831
+log_sufficiency_ratio,Sub-Saharan Africa,SES_raw,0.4522933372,5.585706956,-8.367554948,21.66369136
+log_sufficiency_ratio,Sub-Saharan Africa,rural,0.02309996313,31.48602695,3.828564174,66.51078073
+log_sufficiency_ratio,Sub-Saharan Africa,education,0.5053547226,19.86407149,-29.66902563,104.2826189
+log_sufficiency_ratio,Sub-Saharan Africa,female_share,0.009594949888,30.09288114,6.609560679,58.74896787
+sufficiency_gap,Global,SES_raw,0.04701732241,-2.439525692,-4.846895039,-0.03215634575
+sufficiency_gap,Global,rural,1.455775383e-07,5.996370476,3.761201103,8.23153985
+sufficiency_gap,Global,education,0.5055753437,1.359779487,-2.643444838,5.363003813
+sufficiency_gap,Global,female_share,0.1603789551,-0.9430653935,-2.259760505,0.3736297185
+sufficiency_gap,Global,log_GDP_pc,0.6446341361,-0.2560869798,-1.344312095,0.8321381358
+sufficiency_gap,Global,log_population,0.9672850836,0.04365480544,-2.042529403,2.129839014
+sufficiency_gap,Global,total_HDD,0.2026511071,-1.465202456,-3.719257207,0.7888522958
+sufficiency_gap,Global,total_CDD,0.01425678763,-2.115540113,-3.80743878,-0.4236414454
+sufficiency_gap,Eastern and South-eastern Asia,SES_raw,0.001583264742,-3.739929276,-6.060344183,-1.41951437
+sufficiency_gap,Eastern and South-eastern Asia,rural,0.07708877019,6.915646977,-0.7516023797,14.58289633
+sufficiency_gap,Eastern and South-eastern Asia,education,0.2686224473,6.812988776,-5.25781581,18.88379336
+sufficiency_gap,Eastern and South-eastern Asia,female_share,0.7276458667,-0.9142059492,-6.059261784,4.230849885
+sufficiency_gap,Europe,SES_raw,4.43469492e-07,-2.769766258,-3.84489737,-1.694635147
+sufficiency_gap,Europe,rural,0.002003077254,1.994773302,0.7294115899,3.260135014
+sufficiency_gap,Europe,education,0.1655222264,-2.971539067,-7.171407556,1.228329421
+sufficiency_gap,Europe,female_share,0.1010247091,-0.2730064046,-0.5992950541,0.05328224495
+sufficiency_gap,Latin America and the Caribbean,SES_raw,0.0618190955,-4.477731995,-9.176937137,0.221473146
+sufficiency_gap,Latin America and the Caribbean,rural,0.003514086371,7.731387593,2.539745196,12.92302999
+sufficiency_gap,Latin America and the Caribbean,education,0.6496141139,-2.376766533,-12.63077021,7.877237144
+sufficiency_gap,Latin America and the Caribbean,female_share,0.7467673875,0.801090502,-4.061360692,5.663541696
+sufficiency_gap,Northern Africa and Western Asia,SES_raw,0.4991360215,-2.149111502,-8.3815336,4.083310596
+sufficiency_gap,Northern Africa and Western Asia,rural,0.005854821162,9.806754167,2.832059842,16.78144849
+sufficiency_gap,Northern Africa and Western Asia,education,0.003500184758,26.61050153,8.749056563,44.4719465
+sufficiency_gap,Northern Africa and Western Asia,female_share,0.1605447646,3.42027017,-1.35695827,8.197498611
+sufficiency_gap,Northern America and Oceania,SES_raw,0.9438210362,-0.02413900119,-0.6955282915,0.6472502891
+sufficiency_gap,Northern America and Oceania,rural,0.8720659215,0.03089815561,-0.3451648976,0.4069612088
+sufficiency_gap,Northern America and Oceania,education,0.2591271493,0.8342544998,-0.6147235289,2.283232529
+sufficiency_gap,Northern America and Oceania,female_share,0.8451043384,0.04453288234,-0.4022267933,0.491292558
+sufficiency_gap,South Asia,SES_raw,0.01218733218,-8.076313941,-14.39117152,-1.761456362
+sufficiency_gap,South Asia,rural,0.03279721984,5.891637834,0.4818978191,11.30137785
+sufficiency_gap,South Asia,education,0.3975370883,9.29956271,-12.24441289,30.84353831
+sufficiency_gap,South Asia,female_share,2.430859351e-07,-4.973180272,-6.861103087,-3.085257458
+sufficiency_gap,Sub-Saharan Africa,SES_raw,0.1992641861,-1.081679919,-2.733261312,0.5699014742
+sufficiency_gap,Sub-Saharan Africa,rural,0.02850372926,3.360818797,0.3534064088,6.368231185
+sufficiency_gap,Sub-Saharan Africa,education,0.1508647609,1.819143991,-0.662928579,4.301216561
+sufficiency_gap,Sub-Saharan Africa,female_share,0.9601081096,-0.02794707258,-1.12305974,1.067165595
+sufficiency_deficit,Global,SES_raw,0.001693129276,-2.867498457,-4.657729638,-1.077267276
+sufficiency_deficit,Global,rural,1.294989069e-06,5.155010592,3.06770754,7.242313644
+sufficiency_deficit,Global,education,0.7843827983,0.4151915149,-2.558948385,3.389331415
+sufficiency_deficit,Global,female_share,0.09297405005,-1.152683504,-2.497525061,0.1921580518
+sufficiency_deficit,Global,log_GDP_pc,0.4751029617,-0.3844167381,-1.439362152,0.6705286755
+sufficiency_deficit,Global,log_population,0.3210291369,-1.086731177,-3.233115178,1.059652824
+sufficiency_deficit,Global,total_HDD,0.3374285622,-1.198614892,-3.647633738,1.250403954
+sufficiency_deficit,Global,total_CDD,0.04321660462,-1.675173936,-3.299265497,-0.05108237461
+sufficiency_deficit,Eastern and South-eastern Asia,SES_raw,0.0015308773,-3.561721439,-5.764738739,-1.358704139
+sufficiency_deficit,Eastern and South-eastern Asia,rural,0.08427943841,6.296409282,-0.851930026,13.44474859
+sufficiency_deficit,Eastern and South-eastern Asia,education,0.711057697,2.39277944,-10.26733526,15.05289414
+sufficiency_deficit,Eastern and South-eastern Asia,female_share,0.7608157027,-0.7046431205,-5.241537594,3.832251353
+sufficiency_deficit,Europe,SES_raw,0.0002819667484,-1.294663632,-1.993442211,-0.5958850538
+sufficiency_deficit,Europe,rural,0.04576684233,0.7215414457,0.01357207843,1.429510813
+sufficiency_deficit,Europe,education,0.05214464599,-2.418868237,-4.86018996,0.02245348667
+sufficiency_deficit,Europe,female_share,0.2439331486,-0.189483148,-0.508206362,0.129240066
+sufficiency_deficit,Latin America and the Caribbean,SES_raw,0.04920436093,-3.801882459,-7.590518768,-0.01324614918
+sufficiency_deficit,Latin America and the Caribbean,rural,0.024035858,6.63675121,0.8723049883,12.40119743
+sufficiency_deficit,Latin America and the Caribbean,education,0.03501266526,-9.242102953,-17.83430804,-0.6498978645
+sufficiency_deficit,Latin America and the Caribbean,female_share,0.9670201648,-0.1177969454,-5.701855682,5.466261792
+sufficiency_deficit,Northern Africa and Western Asia,SES_raw,0.4608448575,-1.610690063,-5.891478162,2.670098036
+sufficiency_deficit,Northern Africa and Western Asia,rural,3.642602385e-05,11.50450666,6.043589102,16.96542422
+sufficiency_deficit,Northern Africa and Western Asia,education,0.004386433299,22.0029382,6.865772622,37.14010378
+sufficiency_deficit,Northern Africa and Western Asia,female_share,0.6035360734,0.925147384,-2.566433654,4.416728422
+sufficiency_deficit,Northern America and Oceania,SES_raw,0.6947723396,0.05408086803,-0.2160518625,0.3242135986
+sufficiency_deficit,Northern America and Oceania,rural,0.788413284,0.01937342699,-0.1221140352,0.1608608892
+sufficiency_deficit,Northern America and Oceania,education,0.8709030679,0.0602516156,-0.6664107552,0.7869139864
+sufficiency_deficit,Northern America and Oceania,female_share,0.6419591001,0.05567723438,-0.1790204727,0.2903749415
+sufficiency_deficit,South Asia,SES_raw,0.0006710423668,-8.725697201,-13.75401929,-3.697375115
+sufficiency_deficit,South Asia,rural,0.1650104499,4.70343115,-1.936190255,11.34305256
+sufficiency_deficit,South Asia,education,0.4668058467,6.64973606,-11.26079664,24.56026876
+sufficiency_deficit,South Asia,female_share,0.002936944299,-4.493279798,-7.454238623,-1.532320972
+sufficiency_deficit,Sub-Saharan Africa,SES_raw,7.516142869e-05,-2.992746771,-4.474230025,-1.511263517
+sufficiency_deficit,Sub-Saharan Africa,rural,0.02602546534,3.765378523,0.4497609385,7.080996108
+sufficiency_deficit,Sub-Saharan Africa,education,0.1594072511,2.499427022,-0.9821298331,5.980983877
+sufficiency_deficit,Sub-Saharan Africa,female_share,0.7098148828,-0.4088999337,-2.562673057,1.74487319

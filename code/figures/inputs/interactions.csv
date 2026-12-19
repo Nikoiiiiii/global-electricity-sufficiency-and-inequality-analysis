@@ -1,0 +1,43 @@
+region,interaction,coef_interaction_log_points,p_value,q_value
+Eastern and South-eastern Asia,Rurality x SES,-0.06690612144,0.3568937996,0.5765207532
+Eastern and South-eastern Asia,Rurality x Education,-0.09882727924,0.6854639886,0.8615256024
+Eastern and South-eastern Asia,Female share x SES,-0.02407824373,0.3434261148,0.5765207532
+Eastern and South-eastern Asia,Female share x Education,-0.1717632069,0.02949934098,0.1769960459
+Eastern and South-eastern Asia,SES x Education,0.1545216537,0.2791105594,0.5763237919
+Eastern and South-eastern Asia,Female share x Rurality,0.0835833863,0.303057033,0.5765207532
+Europe,Rurality x SES,0.05782264713,0.2881618959,0.5763237919
+Europe,Rurality x Education,0.177878439,7.71259822e-07,1.619645626e-05
+Europe,Female share x SES,-0.008219385188,0.7079276243,0.8615256024
+Europe,Female share x Education,-0.006910415641,0.7668777053,0.8705098276
+Europe,SES x Education,-0.1382337788,0.0009480086611,0.009954090942
+Europe,Female share x Rurality,-0.01333223482,0.617067546,0.8099011541
+Latin America and the Caribbean,Rurality x SES,0.1070673834,0.1835397927,0.4817919558
+Latin America and the Caribbean,Rurality x Education,0.232254497,0.03808487663,0.1785436289
+Latin America and the Caribbean,Female share x SES,-0.1338571479,0.06647792957,0.2326727535
+Latin America and the Caribbean,Female share x Education,0.09124740194,0.5158864017,0.7316210237
+Latin America and the Caribbean,SES x Education,-0.1386781189,0.1823366427,0.4817919558
+Latin America and the Caribbean,Female share x Rurality,0.133440897,0.2320469776,0.5414429478
+Northern Africa and Western Asia,Rurality x SES,0.1012615814,0.1643714799,0.4817919558
+Northern Africa and Western Asia,Rurality x Education,-0.02439762157,0.8015869634,0.8859645385
+Northern Africa and Western Asia,Female share x SES,0.005827158918,0.9468252603,0.9941665233
+Northern Africa and Western Asia,Female share x Education,-0.08791458834,0.3903306711,0.6071810439
+Northern Africa and Western Asia,SES x Education,0.007156556818,0.895975415,0.9648966007
+Northern Africa and Western Asia,Female share x Rurality,0.04193117517,0.5126468149,0.7316210237
+Northern America and Oceania,Rurality x SES,0.1882051633,0.04251038783,0.1785436289
+Northern America and Oceania,Rurality x Education,0.001922899848,0.9776037028,0.9997807949
+Northern America and Oceania,Female share x SES,-0.05125773956,0.717938002,0.8615256024
+Northern America and Oceania,Female share x Education,1.908496007,4.843592906e-09,2.034309021e-07
+Northern America and Oceania,SES x Education,0.310484445,0.01695754743,0.118702832
+Northern America and Oceania,Female share x Rurality,-0.05217323969,0.2079525786,0.5137651942
+South Asia,Rurality x SES,-0.1161292139,6.430108792e-05,0.0009002152309
+South Asia,Rurality x Education,-0.1843244374,0.3427876935,0.5765207532
+South Asia,Female share x SES,-1.371729382e-05,0.9997807949,0.9997807949
+South Asia,Female share x Education,-0.04337226437,0.6140537627,0.8099011541
+South Asia,SES x Education,0.08790151885,0.2661671644,0.5763237919
+South Asia,Female share x Rurality,-0.07303526872,0.3351898089,0.5765207532
+Sub-Saharan Africa,Rurality x SES,0.01726063636,0.7456161984,0.8698855649
+Sub-Saharan Africa,Rurality x Education,-0.2620183969,0.0424186957,0.1785436289
+Sub-Saharan Africa,Female share x SES,0.08455613796,0.05485487783,0.2094458972
+Sub-Saharan Africa,Female share x Education,0.2777713668,0.01337719531,0.1123684406
+Sub-Saharan Africa,SES x Education,0.1101807143,0.1121490335,0.3623276466
+Sub-Saharan Africa,Female share x Rurality,-0.05054057362,0.5225864455,0.7316210237
