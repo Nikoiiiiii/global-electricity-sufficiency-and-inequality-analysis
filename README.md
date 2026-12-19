@@ -7,6 +7,7 @@ Code, analysis-ready data, and selected results for research into the global spa
 | Location | Contents |
 |---|---|
 | `data/processed/` | Analysis-ready datasets, including sufficiency, controls, and national indicators. |
+| [code/figures/](code/figures/) | Editable plots, figure input tables and instructions for Figures 1–4 and SI1, SI3–SI6. |
 | `code/00_data_preparation/` | Original data-processing notebook. |
 | `code/rq1/` | Electricity sufficiency distributions and inequality metrics. |
 | `code/rq2/` | Spatial and social Theil decompositions. |
@@ -14,12 +15,16 @@ Code, analysis-ready data, and selected results for research into the global spa
 | `code/rq4/` | Contextual moderation models. |
 | `code/rq4_sensitivity/` | Later country fixed-effects sensitivity analysis and plotting scripts. |
 | `code/archive_pilot/` | Earlier exploratory analysis retained for provenance. |
-| `results/` | Available main-analysis tables and the later RQ4 sensitivity outputs. |
+| `results/figures/` | Default local output directory created by the plotting scripts. |
 | `validation/` | Available scripts, intermediate tables and supporting outputs for threshold, non-residential load, rurality and alternative metrics checks. |
 
 ## Data
 
 The four CSVs in `data/processed/` represent successive analysis stages. RQ1 and RQ2 use `global_SE_EC_sufficiency_2015.csv`; RQ3 uses `global_SE_EC_sufficiency_controls_2015.csv`; RQ4 uses `global_SE_EC_sufficiency_controls_nationalindex_2015.csv`. The larger `global_SE_EC2015.csv.gz` is the earlier integrated dataset; decompress it to CSV before use. See [data/README.md](data/README.md) for the raw data and limitations.
+
+## Editing figures
+
+Install the [plotting dependencies](code/figures/requirements.txt) and run `python code/figures/figure2.py` from the repository root to edit Figure 2. The [figure guide](code/figures/) lists the other scripts, inputs and external data requirements.
 
 ## Running the analyses
 
